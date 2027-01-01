@@ -371,7 +371,7 @@ jobs:
         run: cmake --build ${{ env.BUILD_DIR }} -j
 
       # cpp-linter runs clang-tidy and posts findings as PR review comments and step summaries
-      - uses: cpp-linter/cpp-linter-action@v2
+      - uses: cpp-linter/cpp-linter-action@v3
         id: linter
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
